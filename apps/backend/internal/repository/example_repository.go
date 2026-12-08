@@ -1,8 +1,8 @@
 package repository
 
 import (
-	"ai-notetaking-be/internal/entity"
-	"ai-notetaking-be/pkg/database"
+	"mininote-be/internal/entity"
+	"mininote-be/pkg/database"
 	"context"
 
 	"github.com/jackc/pgx/v5/pgxpool"

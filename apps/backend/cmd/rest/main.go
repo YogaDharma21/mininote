@@ -1,11 +1,11 @@
 package main
 
 import (
-	"ai-notetaking-be/internal/controller"
-	"ai-notetaking-be/internal/pkg/serverutils"
-	"ai-notetaking-be/internal/repository"
-	"ai-notetaking-be/internal/service"
-	"ai-notetaking-be/pkg/database"
+	"mininote-be/internal/controller"
+	"mininote-be/internal/pkg/serverutils"
+	"mininote-be/internal/repository"
+	"mininote-be/internal/service"
+	"mininote-be/pkg/database"
 	"log"
 	"os"
 

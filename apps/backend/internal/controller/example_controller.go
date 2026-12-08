@@ -1,9 +1,9 @@
 package controller
 
 import (
-	"ai-notetaking-be/internal/dto"
-	"ai-notetaking-be/internal/pkg/serverutils"
-	"ai-notetaking-be/internal/service"
+	"mininote-be/internal/dto"
+	"mininote-be/internal/pkg/serverutils"
+	"mininote-be/internal/service"
 
 	"github.com/gofiber/fiber/v2"
 )
