@@ -1,9 +1,9 @@
 package repository
 
 import (
-	"ai-notetaking-be/internal/entity"
-	"ai-notetaking-be/internal/pkg/serverutils"
-	"ai-notetaking-be/pkg/database"
+	"mininote-be/internal/entity"
+	"mininote-be/internal/pkg/serverutils"
+	"mininote-be/pkg/database"
 	"context"
 	"errors"
 	"time"
