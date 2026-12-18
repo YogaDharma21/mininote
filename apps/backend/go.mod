@@ -1,4 +1,4 @@
-module ai-notetaking-be
+module mininote-be
 
 go 1.23.2
 

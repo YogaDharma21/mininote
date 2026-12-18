@@ -1,9 +1,9 @@
 package service
 
 import (
-	"ai-notetaking-be/internal/dto"
-	"ai-notetaking-be/internal/entity"
-	"ai-notetaking-be/internal/repository"
+	"mininote-be/internal/dto"
+	"mininote-be/internal/entity"
+	"mininote-be/internal/repository"
 	"context"
 	"time"
 

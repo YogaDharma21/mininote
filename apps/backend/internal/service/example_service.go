@@ -1,8 +1,8 @@
 package service
 
 import (
-	"ai-notetaking-be/internal/dto"
-	"ai-notetaking-be/internal/repository"
+	"mininote-be/internal/dto"
+	"mininote-be/internal/repository"
 	"context"
 	"fmt"
 )

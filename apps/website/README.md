@@ -1,4 +1,4 @@
-# AI Notetaking
+# MiniNote
 
 A React and TypeScript notebook workspace built with Vite and Tailwind CSS.
 
